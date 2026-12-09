@@ -30,3 +30,16 @@ favicon.svg       placeholder favicon
 3. Set long cache headers for `/images`, `/css` and `/js`, e.g. `Cache-Control: public, max-age=31536000`. Rename the files when they change.
 4. Optional speed boost: self-host the fonts. Download Fraunces + Poppins as WOFF2 from Google Fonts, put them in `/fonts`, and replace the Google Fonts `<link>` with `@font-face` rules.
 5. Run Lighthouse (Chrome DevTools → Lighthouse) on the live URL.
+
+## Portfolio single-file versions
+
+Run `node scripts/build-portfolio.js` after any change to rebuild both files in `/portfolio`.
+Each one has the CSS, JS and images inline, plus a floating **Back to homepage** button that links to `https://gghub.sbs/`.
+
+| File | Use it for |
+|---|---|
+| `portfolio/stellas-spreads-single.html` | A complete standalone page. Open it directly or upload it as its own page. |
+| `portfolio/stellas-spreads-wordpress-embed.html` | Paste the whole file into a WordPress **Custom HTML** block (same setup as the Pabili Po page). It loads the site into a full-width iframe, and the back button floats above it. |
+
+The Messenger button sits higher in these builds so it doesn't overlap the back button.
+To change the back-button link, edit `HOME_URL` at the top of `scripts/build-portfolio.js` and rebuild.
