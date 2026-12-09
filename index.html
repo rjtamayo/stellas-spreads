@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Flag JS early so reveal animations never hide content when JS is off -->
+  <script>document.documentElement.classList.add('js')</script>
+
+  <!-- ===================== SEO ===================== -->
+  <title>Stella's Spreads | Homemade-Style Filipino Spreads — Choco Fudge, Ube Pastillas &amp; More</title>
+  <meta name="description" content="Stella's Spreads: proudly Filipino, homemade-style yema and dulce de leche spreads in Choco Fudge, Dark Sweet Chocolate, Yema Caramel, Ube Pastillas and Cookies &amp; Cream. Jars and Squeezie pouches. Reseller and wholesale packages available.">
+  <meta name="keywords" content="Stella's Spreads, Filipino spreads, ube pastillas spread, yema caramel spread, choco fudge spread, bread spread Philippines, reseller spreads, wholesale spreads, rebranding spreads">
+  <meta name="theme-color" content="#461a1e">
+  <!-- TODO: replace [YOUR-DOMAIN] with the live domain -->
+  <link rel="canonical" href="https://[YOUR-DOMAIN]/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stella's Spreads">
+  <meta property="og:title" content="Stella's Spreads — More than just a spread.">
+  <meta property="og:description" content="Homemade-style Filipino spreads in five flavors. Rich. Creamy. Uniquely Filipino. Reseller &amp; wholesale packages available.">
+  <meta property="og:url" content="https://[YOUR-DOMAIN]/">
+  <meta property="og:image" content="https://[YOUR-DOMAIN]/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Stella's Spreads jars and gift box with chocolate spread on toast">
+  <meta property="og:locale" content="en_PH">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon placeholder (TODO: replace with final brand mark) -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/logo-maroon-460.png">
+
+  <!-- Fonts: Fraunces (display) + Poppins (body). display=swap keeps text visible while loading.
+       For best performance, self-host these (see README.md). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,600..700,100,0;1,9..144,600..700,100,1&family=Poppins:wght@400;500;600;700&display=swap">
+
+  <!-- Preload the LCP hero image -->
+  <link rel="preload" as="image" type="image/webp" href="images/pouch-choco-fudge-640.webp" imagesrcset="images/pouch-choco-fudge-320.webp 320w, images/pouch-choco-fudge-640.webp 640w" imagesizes="(min-width:1024px) 280px, 50vw">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured data for search engines (SRP from the October 2026 price list) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Stella's Spreads Food Products Manufacturing",
+        "alternateName": "Stella's Spreads",
+        "url": "https://[YOUR-DOMAIN]/",
+        "logo": "https://[YOUR-DOMAIN]/images/logo-maroon-460.png",
+        "sameAs": ["https://www.facebook.com/stellasspread"]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Stella's Spreads flavors",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Stella's Spreads Choco Fudge", "brand": "Stella's Spreads", "offers": {"@type": "AggregateOffer", "priceCurrency": "PHP", "lowPrice": "94", "highPrice": "304"}}},
+          {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Stella's Spreads Dark Sweet Chocolate", "brand": "Stella's Spreads", "offers": {"@type": "AggregateOffer", "priceCurrency": "PHP", "lowPrice": "94", "highPrice": "304"}}},
+          {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Stella's Spreads Yema Caramel", "brand": "Stella's Spreads", "offers": {"@type": "AggregateOffer", "priceCurrency": "PHP", "lowPrice": "88", "highPrice": "275"}}},
+          {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Stella's Spreads Ube Pastillas", "brand": "Stella's Spreads", "offers": {"@type": "AggregateOffer", "priceCurrency": "PHP", "lowPrice": "90", "highPrice": "289"}}},
+          {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Stella's Spreads Cookies & Cream", "brand": "Stella's Spreads", "offers": {"@type": "AggregateOffer", "priceCurrency": "PHP", "lowPrice": "88", "highPrice": "269"}}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- ===================== Inline SVG icon sprite ===================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.3 5.7 11.4 12 12-6.3.6-11.4 5.7-12 12-.6-6.3-5.7-11.4-12-12C6.3 11.4 11.4 6.3 12 0z"/></symbol>
+    <symbol id="i-spoon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15.5" cy="7" rx="4" ry="5.2" transform="rotate(40 15.5 7)"/><path d="M12.6 10.4L3.5 20.5"/></g></symbol>
+    <symbol id="i-peso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20V4h5a4.5 4.5 0 010 9H8"/><path d="M5 7.5h14M5 10.5h14"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.4"/></g></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></g></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 12.2V4h8.2l9.3 9.3-8.2 8.2z"/><circle cx="7.5" cy="8.5" r="1.4"/></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 11h16v9.5H4zM3 7.5h18V11H3zM12 7.5v13"/><path d="M12 7.5C10.5 4 7 3.8 7 5.8s5 1.7 5 1.7 5 .3 5-1.7-3.5-1.8-5 1.7z"/></g></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 6.5h15a2 2 0 012 2v10h-17a1 1 0 01-1-1v-10a1 1 0 011-1z"/><path d="M16 12.5h4.5v3H16a1.5 1.5 0 010-3zM5 6.5l10-3v3"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></symbol>
+    <symbol id="i-messenger" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5C6.6 2.5 2.5 6.4 2.5 11.6c0 2.7 1.1 5.1 3 6.7v3.2l3-1.7c1.1.3 2.3.5 3.5.5 5.4 0 9.5-3.9 9.5-9.1S17.4 2.5 12 2.5zm1 12.2l-2.4-2.6-4.7 2.6 5.2-5.5 2.5 2.6 4.6-2.6-5.2 5.5z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.5l1.7 4.3-2.2 1.4a10.5 10.5 0 006.8 6.8l1.4-2.2 4.3 1.7V19a1.5 1.5 0 01-1.5 1.5A16.5 16.5 0 013.5 5 1.5 1.5 0 015 3.5z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0114 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header / navigation ===================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Stella's Spreads — back to top">
+        <picture>
+          <source type="image/webp" srcset="images/logo-maroon-460.webp">
+          <img src="images/logo-maroon-460.png" alt="Stella's Spreads" width="460" height="202">
+        </picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#products">Flavors</a></li>
+          <li><a href="#why">Why Stella's</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--gold" href="#packages">Become a Reseller</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Proudly Filipino · Homemade-style</p>
+          <h1 id="hero-title" data-reveal style="--d:1">More than just <em>a spread.</em></h1>
+          <p class="hero-lead" data-reveal style="--d:2">
+            Rich. Creamy. Uniquely Filipino. Our yema and dulce de leche spreads come in five flavors families love,
+            made with care and priced for every home across the Philippines.
+          </p>
+          <div class="hero-ctas" data-reveal style="--d:3">
+            <a class="btn btn--gold" href="#products">Shop Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#packages">Become a Reseller</a>
+          </div>
+          <ul class="hero-facts" data-reveal style="--d:4">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>5 Filipino-loved flavors</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Jars &amp; Squeezie pouches</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>SRP from ₱88</li>
+          </ul>
+        </div>
+
+        <!-- 3D product stage: layers move on scroll (depth parallax) and pointer -->
+        <div class="hero-stage" data-stage data-reveal="scale" style="--d:2">
+          <div class="ring" aria-hidden="true"></div>
+          <div class="blob" aria-hidden="true"></div>
+          <svg class="sparkle sparkle--1" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+          <svg class="sparkle sparkle--2" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+          <svg class="sparkle sparkle--3" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+
+          <div class="layer layer--left" data-depth="0.5">
+            <div class="float">
+              <picture>
+                <source type="image/webp" srcset="images/jar-ube-pastillas-holiday-320.webp 320w, images/jar-ube-pastillas-holiday-640.webp 640w" sizes="(min-width:1024px) 190px, 34vw">
+                <img src="images/jar-ube-pastillas-holiday-640.png" width="640" height="801" alt="Stella's Spreads Ube Pastillas jar with holiday label">
+              </picture>
+            </div>
+          </div>
+          <div class="layer layer--main" data-depth="1">
+            <div class="float">
+              <picture>
+                <source type="image/webp" srcset="images/pouch-choco-fudge-320.webp 320w, images/pouch-choco-fudge-640.webp 640w" sizes="(min-width:1024px) 280px, 50vw">
+                <img src="images/pouch-choco-fudge-640.png" width="640" height="904" fetchpriority="high" alt="Stella's Squeezie Choco Fudge 200g pouch with chocolate pouring onto bread">
+              </picture>
+            </div>
+          </div>
+          <div class="layer layer--right" data-depth="1.6">
+            <div class="float">
+              <picture>
+                <source type="image/webp" srcset="images/jar-yema-caramel-holiday-320.webp 320w, images/jar-yema-caramel-holiday-640.webp 640w" sizes="(min-width:1024px) 190px, 34vw">
+                <img src="images/jar-yema-caramel-holiday-640.png" width="640" height="789" alt="Stella's Spreads Yema Caramel jar with holiday label">
+              </picture>
+            </div>
+          </div>
+          <div class="badge-sticker" aria-hidden="true"><span>Proudly<strong>Pinoy</strong>made</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavor marquee (decorative duplicate list for a seamless loop) -->
+    <div class="marquee" aria-label="Our flavors">
+      <div class="marquee-track">
+        <ul>
+          <li>Choco Fudge</li><li>Dark Sweet Chocolate</li><li>Yema Caramel</li><li>Ube Pastillas</li><li>Cookies &amp; Cream</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Choco Fudge</li><li>Dark Sweet Chocolate</li><li>Yema Caramel</li><li>Ube Pastillas</li><li>Cookies &amp; Cream</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===================== 2. ABOUT / OUR STORY ===================== -->
+    <section class="section section--cream" id="story" aria-labelledby="story-title">
+      <div class="container about-grid">
+        <!-- Scroll-driven flavor showcase: the tall wrapper pins a 100vh stage; scroll progress
+             spins the product in 3D and swaps flavor at the edge-on moment (see js/main.js §10). -->
+        <div class="sv" data-showcase style="--n:5">
+          <div class="sv-sticky">
+            <div class="sv-stage">
+              <canvas class="sv-particles" aria-hidden="true"></canvas>
+              <div class="sv-disc" aria-hidden="true"></div>
+              <p class="sv-bigname" aria-hidden="true" data-sv-bigname>Choco Fudge</p>
+              <div class="sv-spin">
+            <figure class="sv-slide is-active" data-name="Choco Fudge" data-accent="#d13b6f" data-desc="Thick, smooth and fudgy. Deep cocoa on our creamy yema base.">
+              <picture class="sv-jar">
+                <source type="image/webp" srcset="images/jar-choco-fudge-holiday-320.webp 320w, images/jar-choco-fudge-holiday-640.webp 640w" sizes="(min-width:1024px) 240px, 36vw">
+                <img src="images/jar-choco-fudge-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="">
+              </picture>
+              <picture class="sv-pouch">
+                <source type="image/webp" srcset="images/pouch-choco-fudge-320.webp 320w, images/pouch-choco-fudge-640.webp 640w" sizes="(min-width:1024px) 380px, 60vw">
+                <img src="images/pouch-choco-fudge-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Choco Fudge Squeezie pouch and jar">
+              </picture>
+            </figure>
+            <figure class="sv-slide" data-name="Dark Sweet Chocolate" data-accent="#c0302f" data-desc="Bolder cocoa and slightly less sweet, for true chocolate lovers.">
+              <picture class="sv-jar">
+                <source type="image/webp" srcset="images/jar-dark-sweet-chocolate-holiday-320.webp 320w, images/jar-dark-sweet-chocolate-holiday-640.webp 640w" sizes="(min-width:1024px) 240px, 36vw">
+                <img src="images/jar-dark-sweet-chocolate-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="">
+              </picture>
+              <picture class="sv-pouch">
+                <source type="image/webp" srcset="images/pouch-dark-sweet-chocolate-320.webp 320w, images/pouch-dark-sweet-chocolate-640.webp 640w" sizes="(min-width:1024px) 380px, 60vw">
+                <img src="images/pouch-dark-sweet-chocolate-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Dark Sweet Chocolate Squeezie pouch and jar">
+              </picture>
+            </figure>
+            <figure class="sv-slide" data-name="Yema Caramel" data-accent="#e8901b" data-desc="Classic homemade yema sweetness with a velvety caramel twist.">
+              <picture class="sv-jar">
+                <source type="image/webp" srcset="images/jar-yema-caramel-holiday-320.webp 320w, images/jar-yema-caramel-holiday-640.webp 640w" sizes="(min-width:1024px) 240px, 36vw">
+                <img src="images/jar-yema-caramel-holiday-640.png" width="640" height="789" loading="lazy" decoding="async" alt="">
+              </picture>
+              <picture class="sv-pouch">
+                <source type="image/webp" srcset="images/pouch-yema-caramel-320.webp 320w, images/pouch-yema-caramel-640.webp 640w" sizes="(min-width:1024px) 380px, 60vw">
+                <img src="images/pouch-yema-caramel-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Yema Caramel Squeezie pouch and jar">
+              </picture>
+            </figure>
+            <figure class="sv-slide" data-name="Ube Pastillas" data-accent="#7b33b8" data-desc="Rich ube and milky pastillas sweetness, the best of Filipino sweets.">
+              <picture class="sv-jar">
+                <source type="image/webp" srcset="images/jar-ube-pastillas-holiday-320.webp 320w, images/jar-ube-pastillas-holiday-640.webp 640w" sizes="(min-width:1024px) 240px, 36vw">
+                <img src="images/jar-ube-pastillas-holiday-640.png" width="640" height="801" loading="lazy" decoding="async" alt="">
+              </picture>
+              <picture class="sv-pouch">
+                <source type="image/webp" srcset="images/pouch-ube-pastillas-320.webp 320w, images/pouch-ube-pastillas-640.webp 640w" sizes="(min-width:1024px) 380px, 60vw">
+                <img src="images/pouch-ube-pastillas-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Ube Pastillas Squeezie pouch and jar">
+              </picture>
+            </figure>
+            <figure class="sv-slide" data-name="Cookies &amp; Cream" data-accent="#2563c9" data-desc="Creamy and milky, with crushed cookie bits for a fun crunch.">
+              <picture class="sv-jar">
+                <source type="image/webp" srcset="images/jar-cookies-cream-holiday-320.webp 320w, images/jar-cookies-cream-holiday-640.webp 640w" sizes="(min-width:1024px) 240px, 36vw">
+                <img src="images/jar-cookies-cream-holiday-640.png" width="640" height="800" loading="lazy" decoding="async" alt="">
+              </picture>
+              <picture class="sv-pouch">
+                <source type="image/webp" srcset="images/pouch-cookies-cream-320.webp 320w, images/pouch-cookies-cream-640.webp 640w" sizes="(min-width:1024px) 380px, 60vw">
+                <img src="images/pouch-cookies-cream-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Cookies &amp; Cream Squeezie pouch and jar">
+              </picture>
+            </figure>
+              </div>
+            </div>
+            <div class="sv-info">
+              <p class="sv-count"><b data-sv-index>01</b> / 05</p>
+              <h3 data-sv-name aria-live="polite">Choco Fudge</h3>
+              <p data-sv-desc>Thick, smooth and fudgy. Deep cocoa on our creamy yema base.</p>
+              <a href="#products" class="sv-link">See sizes &amp; prices <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <ol class="sv-dots" aria-label="Flavors">
+              <li><button type="button" data-sv-go="0" aria-label="Show Choco Fudge" aria-current="true"></button></li>
+              <li><button type="button" data-sv-go="1" aria-label="Show Dark Sweet Chocolate"></button></li>
+              <li><button type="button" data-sv-go="2" aria-label="Show Yema Caramel"></button></li>
+              <li><button type="button" data-sv-go="3" aria-label="Show Ube Pastillas"></button></li>
+              <li><button type="button" data-sv-go="4" aria-label="Show Cookies &amp; Cream"></button></li>
+            </ol>
+            <p class="sv-hint" aria-hidden="true"><span></span>Scroll to taste the next flavor</p>
+          </div>
+        </div>
+
+
+        <div class="about-copy">
+          <p class="eyebrow" data-reveal>Our Story</p>
+          <h2 id="story-title" class="about-title" data-reveal style="--d:1">From a small kitchen to Filipino tables nationwide</h2>
+          <p class="lead" data-reveal style="--d:2">
+            Stella's Spreads Food Products Manufacturing is a proudly Filipino brand offering high-quality,
+            homemade-style spreads made with care. From a small kitchen idea, it has grown into a trusted name
+            delivering delicious, affordable, and safe products across the Philippines.
+          </p>
+          <!-- TODO: replace placeholders with the real founding story -->
+          <p data-reveal style="--d:3">
+            It started in <span class="ph">[YEAR]</span> in <span class="ph">[CITY / PROVINCE]</span>, with one recipe:
+            a slow-cooked yema and dulce de leche base, the kind you'd find in a lola's kitchen.
+            <span class="ph">[ONE OR TWO SENTENCES ABOUT THE FOUNDER AND HOW IT BEGAN]</span>
+          </p>
+          <p data-reveal style="--d:4">
+            Every flavor is built on that same creamy base. It's for the <em>pandesal</em> at breakfast,
+            the sandwich in the <em>baon</em>, and the cake at every celebration.
+          </p>
+          <ul class="stats" data-reveal style="--d:5">
+            <li><strong data-count="5">5</strong><span>signature flavors</span></li>
+            <li><strong data-count="4">4</strong><span>sizes, 120g–410g</span></li>
+            <li><strong><span class="ph">[X]</span>+</strong><span>resellers nationwide</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 0h1440v20c-240 40-480 40-720 20S240 0 0 30z"/></svg>
+
+    <!-- ===================== 3. FEATURED PRODUCTS ===================== -->
+    <section class="section" id="products" aria-labelledby="products-title" style="padding-top:calc(var(--section-y) - 60px)">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Our Flavors</p>
+          <h2 id="products-title" data-reveal style="--d:1">Five flavors. One creamy, homemade base.</h2>
+          <p data-reveal style="--d:2">Every spread starts with a smooth yema or dulce de leche base. Choose a classic jar or the easy-squeeze Squeezie pouch.</p>
+          <p class="price-note" data-reveal style="--d:3">Suggested retail prices (SRP), effective October 2026.</p>
+        </header>
+
+        <div class="product-grid">
+
+          <!-- ---------- Product: Choco Fudge ---------- -->
+          <article class="product-card" data-flavor="choco" data-tilt data-reveal style="--d:0">
+            <div class="product-media">
+              <span class="from-badge">from <b>₱94</b></span>
+              <div class="format-toggle" role="group" aria-label="Choco Fudge packaging">
+                <button type="button" aria-pressed="true" data-format="pouch">Squeezie</button>
+                <button type="button" aria-pressed="false" data-format="jar">Jar</button>
+              </div>
+              <div class="flip">
+                <picture>
+                  <source type="image/webp" srcset="images/pouch-choco-fudge-320.webp 320w, images/pouch-choco-fudge-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/pouch-choco-fudge-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Choco Fudge Squeezie 200g pouch">
+                </picture>
+                <picture>
+                  <source type="image/webp" srcset="images/jar-choco-fudge-holiday-320.webp 320w, images/jar-choco-fudge-holiday-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/jar-choco-fudge-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="Choco Fudge jar with holiday label">
+                </picture>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Choco Fudge</h3>
+              <p>A creamy yema base blended with rich chocolate for a thick, smooth, fudgy spread.</p>
+              <ul class="tags" aria-label="Best for"><li>Sandwiches</li><li>Cakes</li><li>Waffles</li><li>Toppings</li></ul>
+              <details>
+                <summary>More about this flavor</summary>
+                <p>Stella's Spreads Choco Fudge is crafted from a creamy yema or dulce de leche base blended with rich chocolate flavor for a thick, smooth, and fudgy consistency. It delivers deep cocoa goodness while maintaining the signature creamy texture of our spreads. Ideal for sandwiches, cakes, waffles, and dessert toppings, it provides a satisfying chocolate experience in every spoonful.</p>
+              </details>
+              <p class="sizes-label">Sizes &amp; SRP</p>
+              <ul class="sizes">
+                <li><span>120g <small>jar</small></span><b>₱94</b></li>
+                <li><span>200g <small>pouch</small></span><b>₱199</b></li>
+                <li><span>270g <small>jar</small></span><b>₱208</b></li>
+                <li><span>410g <small>jar</small></span><b>₱304</b></li>
+              </ul>
+              <a class="btn btn--block" href="#contact" data-order="Choco Fudge">Order Choco Fudge <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ---------- Product: Dark Sweet Chocolate ---------- -->
+          <article class="product-card" data-flavor="dark" data-tilt data-reveal style="--d:1">
+            <div class="product-media">
+              <span class="from-badge">from <b>₱94</b></span>
+              <div class="format-toggle" role="group" aria-label="Dark Sweet Chocolate packaging">
+                <button type="button" aria-pressed="true" data-format="pouch">Squeezie</button>
+                <button type="button" aria-pressed="false" data-format="jar">Jar</button>
+              </div>
+              <div class="flip">
+                <picture>
+                  <source type="image/webp" srcset="images/pouch-dark-sweet-chocolate-320.webp 320w, images/pouch-dark-sweet-chocolate-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/pouch-dark-sweet-chocolate-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Dark Sweet Choco Squeezie 200g pouch">
+                </picture>
+                <picture>
+                  <source type="image/webp" srcset="images/jar-dark-sweet-chocolate-holiday-320.webp 320w, images/jar-dark-sweet-chocolate-holiday-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/jar-dark-sweet-chocolate-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="Dark Sweet Chocolate jar with holiday label">
+                </picture>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Dark Sweet Chocolate</h3>
+              <p>Deeper cocoa on a creamy yema base. Smooth, rich and slightly less sweet.</p>
+              <ul class="tags" aria-label="Best for"><li>Baking</li><li>Spreading</li><li>Dessert toppings</li></ul>
+              <details>
+                <summary>More about this flavor</summary>
+                <p>Stella's Spreads Dark Sweet Chocolate is built on a creamy yema or dulce de leche base enhanced with a deeper cocoa flavor. Smooth, rich, and slightly less sweet, it's perfect for those who enjoy a more intense chocolate taste. Ideal for baking, spreading, and dessert toppings, it delivers bold chocolate satisfaction with every spoonful.</p>
+              </details>
+              <p class="sizes-label">Sizes &amp; SRP</p>
+              <ul class="sizes">
+                <li><span>120g <small>jar</small></span><b>₱94</b></li>
+                <li><span>200g <small>pouch</small></span><b>₱199</b></li>
+                <li><span>270g <small>jar</small></span><b>₱208</b></li>
+                <li><span>410g <small>jar</small></span><b>₱304</b></li>
+              </ul>
+              <a class="btn btn--block" href="#contact" data-order="Dark Sweet Chocolate">Order Dark Sweet Chocolate <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ---------- Product: Yema Caramel ---------- -->
+          <article class="product-card" data-flavor="yema" data-tilt data-reveal style="--d:2">
+            <div class="product-media">
+              <span class="from-badge">from <b>₱88</b></span>
+              <div class="format-toggle" role="group" aria-label="Yema Caramel packaging">
+                <button type="button" aria-pressed="true" data-format="pouch">Squeezie</button>
+                <button type="button" aria-pressed="false" data-format="jar">Jar</button>
+              </div>
+              <div class="flip">
+                <picture>
+                  <source type="image/webp" srcset="images/pouch-yema-caramel-320.webp 320w, images/pouch-yema-caramel-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/pouch-yema-caramel-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Yema Caramel Squeezie 200g pouch">
+                </picture>
+                <picture>
+                  <source type="image/webp" srcset="images/jar-yema-caramel-holiday-320.webp 320w, images/jar-yema-caramel-holiday-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/jar-yema-caramel-holiday-640.png" width="640" height="789" loading="lazy" decoding="async" alt="Yema Caramel jar with holiday label">
+                </picture>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Yema Caramel</h3>
+              <p>Classic homemade yema sweetness with a caramel twist. Velvety and easy to spread.</p>
+              <ul class="tags" aria-label="Best for"><li>Bread</li><li>Cake filling</li><li>Pastries</li><li>Toppings</li></ul>
+              <details>
+                <summary>More about this flavor</summary>
+                <p>Stella's Spreads Yema Caramel is a rich, creamy indulgence made from a smooth yema or dulce de leche base, delivering that classic homemade sweetness with a delicious caramel twist. It has a velvety texture that spreads easily and melts beautifully in every bite. Perfect as a bread spread, cake filling, dessert topping, or pastry ingredient, this flavor offers a balanced sweetness that both kids and adults love.</p>
+              </details>
+              <p class="sizes-label">Sizes &amp; SRP</p>
+              <ul class="sizes">
+                <li><span>120g <small>jar</small></span><b>₱88</b></li>
+                <li><span>200g <small>pouch</small></span><b>₱198</b></li>
+                <li><span>270g <small>jar</small></span><b>₱192</b></li>
+                <li><span>410g <small>jar</small></span><b>₱275</b></li>
+              </ul>
+              <a class="btn btn--block" href="#contact" data-order="Yema Caramel">Order Yema Caramel <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ---------- Product: Ube Pastillas ---------- -->
+          <article class="product-card" data-flavor="ube" data-tilt data-reveal style="--d:0">
+            <div class="product-media">
+              <span class="from-badge">from <b>₱90</b></span>
+              <div class="format-toggle" role="group" aria-label="Ube Pastillas packaging">
+                <button type="button" aria-pressed="true" data-format="pouch">Squeezie</button>
+                <button type="button" aria-pressed="false" data-format="jar">Jar</button>
+              </div>
+              <div class="flip">
+                <picture>
+                  <source type="image/webp" srcset="images/pouch-ube-pastillas-320.webp 320w, images/pouch-ube-pastillas-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/pouch-ube-pastillas-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Ube Pastillas Squeezie 200g pouch">
+                </picture>
+                <picture>
+                  <source type="image/webp" srcset="images/jar-ube-pastillas-holiday-320.webp 320w, images/jar-ube-pastillas-holiday-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/jar-ube-pastillas-holiday-640.png" width="640" height="801" loading="lazy" decoding="async" alt="Ube Pastillas jar with holiday label">
+                </picture>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Ube Pastillas</h3>
+              <p>Rich ube flavor on a milky yema base. A Filipino-inspired favorite.</p>
+              <ul class="tags" aria-label="Best for"><li>Pandesal</li><li>Cakes</li><li>Pastries</li><li>Fillings</li></ul>
+              <details>
+                <summary>More about this flavor</summary>
+                <p>Stella's Spreads Ube Pastillas combines a rich ube flavor with a smooth yema or dulce de leche base, creating a creamy and indulgent spread. Its vibrant taste and milky sweetness make it ideal for pandesal, cakes, pastries, and dessert fillings. A unique flavor that highlights the best of Filipino-inspired sweets.</p>
+              </details>
+              <p class="sizes-label">Sizes &amp; SRP</p>
+              <ul class="sizes">
+                <li><span>120g <small>jar</small></span><b>₱90</b></li>
+                <li><span>200g <small>pouch</small></span><b>₱192</b></li>
+                <li><span>270g <small>jar</small></span><b>₱199</b></li>
+                <li><span>410g <small>jar</small></span><b>₱289</b></li>
+              </ul>
+              <a class="btn btn--block" href="#contact" data-order="Ube Pastillas">Order Ube Pastillas <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <!-- ---------- Product: Cookies & Cream ---------- -->
+          <article class="product-card" data-flavor="cookies" data-tilt data-reveal style="--d:1">
+            <div class="product-media">
+              <span class="from-badge">from <b>₱88</b></span>
+              <div class="format-toggle" role="group" aria-label="Cookies and Cream packaging">
+                <button type="button" aria-pressed="true" data-format="pouch">Squeezie</button>
+                <button type="button" aria-pressed="false" data-format="jar">Jar</button>
+              </div>
+              <div class="flip">
+                <picture>
+                  <source type="image/webp" srcset="images/pouch-cookies-cream-320.webp 320w, images/pouch-cookies-cream-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/pouch-cookies-cream-640.png" width="640" height="904" loading="lazy" decoding="async" alt="Cookies and Cream Squeezie 200g pouch">
+                </picture>
+                <picture>
+                  <source type="image/webp" srcset="images/jar-cookies-cream-holiday-320.webp 320w, images/jar-cookies-cream-holiday-640.webp 640w" sizes="(min-width:1024px) 230px, (min-width:640px) 30vw, 62vw">
+                  <img src="images/jar-cookies-cream-holiday-640.png" width="640" height="800" loading="lazy" decoding="async" alt="Cookies and Cream jar with holiday label">
+                </picture>
+              </div>
+            </div>
+            <div class="product-body">
+              <h3>Cookies &amp; Cream</h3>
+              <p>A sweet, creamy yema base mixed with crushed cookie bits for a delightful crunch.</p>
+              <ul class="tags" aria-label="Best for"><li>Bread</li><li>Pastries</li><li>Milkshakes</li><li>Desserts</li></ul>
+              <details>
+                <summary>More about this flavor</summary>
+                <p>Stella's Spreads Cookies &amp; Cream features a sweet and creamy yema or dulce de leche base mixed with crushed cookie bits for added texture and flavor. The smooth, milky richness combined with delightful cookie crunch makes it perfect for bread, pastries, milkshakes, and dessert creations. A fun and indulgent treat for all ages.</p>
+              </details>
+              <p class="sizes-label">Sizes &amp; SRP</p>
+              <ul class="sizes">
+                <li><span>120g <small>jar</small></span><b>₱88</b></li>
+                <li><span>200g <small>pouch</small></span><b>₱182</b></li>
+                <li><span>270g <small>jar</small></span><b>₱185</b></li>
+                <li><span>410g <small>jar</small></span><b>₱269</b></li>
+              </ul>
+              <a class="btn btn--block" href="#contact" data-order="Cookies &amp; Cream">Order Cookies &amp; Cream <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== 3b. GIFT BOX SHOWCASE ===================== -->
+    <!-- Scroll-linked: as the stage scrolls in, the box tilts up and the five jars rise
+         out of it one by one and fan into an arc (js/main.js §11). -->
+    <section class="gift" id="gift-box" aria-labelledby="gift-title">
+      <div class="gift-glow" aria-hidden="true"></div>
+      <svg class="sparkle gift-sp1" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle gift-sp2" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle gift-sp3" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+      <div class="container">
+        <header class="gift-head">
+          <p class="eyebrow" data-reveal>Perfect for gifting</p>
+          <h2 id="gift-title" data-reveal style="--d:1">All five flavors. <em>One gift box.</em></h2>
+          <p data-reveal style="--d:2">Can't pick one? The Five-Flavor Box has one jar of every Stella's flavor in a bright window box. It's a ready-made pasalubong or <em>pang-regalo</em> for the holidays.</p>
+        </header>
+
+        <div class="gift-stage" data-gift>
+          <div class="gift-jars">
+            <figure class="gift-jar" style="--i:0">
+              <figcaption>Yema Caramel</figcaption>
+              <picture>
+                <source type="image/webp" srcset="images/jar-yema-caramel-holiday-320.webp">
+                <img src="images/jar-yema-caramel-holiday-640.png" width="640" height="789" loading="lazy" decoding="async" alt="Yema Caramel jar">
+              </picture>
+            </figure>
+            <figure class="gift-jar" style="--i:1">
+              <figcaption>Choco Fudge</figcaption>
+              <picture>
+                <source type="image/webp" srcset="images/jar-choco-fudge-holiday-320.webp">
+                <img src="images/jar-choco-fudge-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="Choco Fudge jar">
+              </picture>
+            </figure>
+            <figure class="gift-jar" style="--i:2">
+              <figcaption>Ube Pastillas</figcaption>
+              <picture>
+                <source type="image/webp" srcset="images/jar-ube-pastillas-holiday-320.webp">
+                <img src="images/jar-ube-pastillas-holiday-640.png" width="640" height="801" loading="lazy" decoding="async" alt="Ube Pastillas jar">
+              </picture>
+            </figure>
+            <figure class="gift-jar" style="--i:3">
+              <figcaption>Dark Sweet Chocolate</figcaption>
+              <picture>
+                <source type="image/webp" srcset="images/jar-dark-sweet-chocolate-holiday-320.webp">
+                <img src="images/jar-dark-sweet-chocolate-holiday-640.png" width="640" height="802" loading="lazy" decoding="async" alt="Dark Sweet Chocolate jar">
+              </picture>
+            </figure>
+            <figure class="gift-jar" style="--i:4">
+              <figcaption>Cookies &amp; Cream</figcaption>
+              <picture>
+                <source type="image/webp" srcset="images/jar-cookies-cream-holiday-320.webp">
+                <img src="images/jar-cookies-cream-holiday-640.png" width="640" height="800" loading="lazy" decoding="async" alt="Cookies &amp; Cream jar">
+              </picture>
+            </figure>
+          </div>
+          <div class="gift-boximg">
+            <picture>
+              <source type="image/webp" srcset="images/gift-box-5-flavors-480.webp 480w, images/gift-box-5-flavors-710.webp 710w" sizes="(min-width:800px) 720px, 94vw">
+              <img src="images/gift-box-5-flavors-710.jpg" width="710" height="220" loading="lazy" decoding="async" alt="Stella's Five-Flavor gift box with a window showing all five jars">
+            </picture>
+          </div>
+          <div class="gift-shadow" aria-hidden="true"></div>
+        </div>
+
+        <div class="gift-foot" data-reveal>
+          <ul class="gift-perks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>One jar of each flavor</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Colorful window box</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Great for Noche Buena &amp; pasalubong</li>
+          </ul>
+          <div class="gift-buy">
+            <p class="gift-price"><small>Gift box price</small><span class="ph">[PRICE]</span></p>
+            <a class="btn btn--gold" href="#contact" data-order="Five-Flavor Gift Box">Order a gift box <svg aria-hidden="true"><use href="#i-gift"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. WHY CHOOSE STELLA'S (scroll timeline) ===================== -->
+    <!-- The center line fills as you scroll; each step lights up when the line reaches it (js/main.js §12). -->
+    <section class="section section--cream" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Why Stella's</p>
+          <h2 id="why-title" data-reveal style="--d:1">Made like it's for our own family</h2>
+          <p data-reveal style="--d:2">Four promises in every jar and pouch.</p>
+        </header>
+        <div class="timeline" data-timeline>
+          <div class="tl-track" aria-hidden="true"><div class="tl-fill"></div></div>
+          <ol class="tl-list">
+          <li class="tl-step">
+            <div class="tl-node" aria-hidden="true"><svg><use href="#i-spoon"/></svg></div>
+            <div class="tl-card">
+              <span class="tl-num" aria-hidden="true">01</span>
+              <h3>Homemade taste</h3>
+              <p>Every flavor starts from a slow-cooked yema and dulce de leche base, so it tastes just like homemade.</p>
+            </div>
+          </li>
+          <li class="tl-step">
+            <div class="tl-node" aria-hidden="true"><svg><use href="#i-peso"/></svg></div>
+            <div class="tl-card">
+              <span class="tl-num" aria-hidden="true">02</span>
+              <h3>Affordable</h3>
+              <p>Premium flavor at everyday prices. Jars start at an SRP of ₱88, with sizes for every budget.</p>
+            </div>
+          </li>
+          <li class="tl-step">
+            <div class="tl-node" aria-hidden="true"><svg><use href="#i-shield"/></svg></div>
+            <div class="tl-card">
+              <span class="tl-num" aria-hidden="true">03</span>
+              <h3>Safe &amp; made with care</h3>
+              <p>Prepared and sealed with strict hygiene. <!-- TODO: add FDA LTO / CPR number if available --><span class="ph">[FDA LTO / CPR No.]</span></p>
+            </div>
+          </li>
+          <li class="tl-step">
+            <div class="tl-node" aria-hidden="true"><svg><use href="#i-truck"/></svg></div>
+            <div class="tl-card">
+              <span class="tl-num" aria-hidden="true">04</span>
+              <h3>Across the Philippines</h3>
+              <p>Shipped nationwide, with free shipping and bonus products on fully paid reseller and wholesale orders.</p>
+            </div>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campaign banner (scroll-linked 3D tilt) -->
+    <section class="section--cream campaign" aria-label="Pangbaon sa School campaign">
+      <div class="container">
+        <div class="campaign-frame" data-campaign data-reveal="scale">
+          <picture>
+            <source type="image/webp" srcset="images/banner-pangbaon-768.webp 768w, images/banner-pangbaon-1280.webp 1280w, images/banner-pangbaon-1920.webp 1920w" sizes="(min-width:1240px) 1200px, 94vw">
+            <img src="images/banner-pangbaon-1920.jpg" width="1920" height="768" loading="lazy" decoding="async"
+                 alt="Pangbaon sa School! A smiling student eats bread with Stella's spread beside five jars: Choco Fudge, Ube Pastillas, Yema Caramel, Cookies & Cream and Dark Sweet Chocolate. Perfect for school and loved by kids and parents.">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. RESELLER & WHOLESALER PACKAGES ===================== -->
+    <section class="section section--maroon" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Grow with Stella's</p>
+          <h2 id="packages-title" data-reveal style="--d:1">Reseller &amp; Wholesaler Packages</h2>
+          <p data-reveal style="--d:2">Start a small business with a product Filipinos already love, or stock your store in bulk. Ask us for the full price list.</p>
+        </header>
+
+        <div class="packages-grid">
+          <!-- Reseller -->
+          <article class="package" data-reveal="left">
+            <p class="package-kicker">Start small</p>
+            <h3>Reseller Package</h3>
+            <p class="package-price">Starting at <strong>₱59</strong><span>per 120g jar, rebranded · pouches from ₱119</span></p>
+            <p class="package-min"><strong>20</strong><span>jars per size, minimum</span></p>
+            <dl>
+              <div><svg aria-hidden="true"><use href="#i-box"/></svg><dt>Sizes available</dt><dd>120g, 270g and 410g jars, plus the 200g Squeezie pouch</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-tag"/></svg><dt>Rebranding included</dt><dd>Reseller pricing comes with your own label</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-gift"/></svg><dt>Free shipping + bonus products</dt><dd>On fully paid orders</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-wallet"/></svg><dt>Payment</dt><dd>Down payment required</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-clock"/></svg><dt>Custom layout</dt><dd>Add 5–7 days, depending on design approval</dd></div>
+            </dl>
+            <a class="btn btn--gold btn--block" href="#contact" data-inquiry="Reseller">Become a Reseller <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <!-- Wholesaler -->
+          <article class="package package--featured" data-reveal="right">
+            <span class="package-ribbon">Best value</span>
+            <p class="package-kicker">Go big</p>
+            <h3>Wholesaler Package</h3>
+            <p class="package-price">Starting at <strong>₱54</strong><span>per 120g jar, unlabelled · ₱55 rebranded</span></p>
+            <p class="package-min"><strong>500</strong><span>jars per size, minimum</span></p>
+            <dl>
+              <div><svg aria-hidden="true"><use href="#i-box"/></svg><dt>Sizes available</dt><dd>120g, 270g and 410g jars</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-tag"/></svg><dt>Unlabelled or rebranded</dt><dd>Choose plain jars or your own label</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-gift"/></svg><dt>Free shipping + bonus products</dt><dd>On fully paid orders</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-wallet"/></svg><dt>Payment</dt><dd>Down payment required</dd></div>
+              <div><svg aria-hidden="true"><use href="#i-peso"/></svg><dt>Lowest per-jar pricing</dt><dd>Our best rates for bulk buyers</dd></div>
+            </dl>
+            <a class="btn btn--block" href="#contact" data-inquiry="Wholesale">Inquire for Wholesale <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+        <p class="package-notes" data-reveal>Prices effective October 2026; per-jar price varies by flavor and size. A down payment is also required for orders outside Bulacan and Metro Manila.
+          Want the full price list? <a href="https://www.facebook.com/stellasspread" target="_blank" rel="noopener">Message us on Facebook</a>.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 6. TESTIMONIALS (placeholders) ===================== -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Sabi nila</p>
+          <h2 id="reviews-title" data-reveal style="--d:1">Loved by kids, parents &amp; resellers</h2>
+        </header>
+        <!-- TODO: replace with real customer quotes (with permission) -->
+        <div class="testi-grid">
+          <figure class="testi" data-reveal style="--d:0">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p><span class="ph">[CUSTOMER QUOTE: e.g. a parent on using it for the kids' baon]</span></p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">A</span><span><cite><span class="ph">[CUSTOMER NAME]</span></cite><small><span class="ph">[CITY]</span> · Parent</small></span></figcaption>
+          </figure>
+          <figure class="testi" data-reveal style="--d:1">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p><span class="ph">[RESELLER QUOTE: e.g. how fast the jars sell]</span></p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">B</span><span><cite><span class="ph">[RESELLER NAME]</span></cite><small><span class="ph">[CITY]</span> · Reseller</small></span></figcaption>
+          </figure>
+          <figure class="testi" data-reveal style="--d:2">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p><span class="ph">[CUSTOMER QUOTE: e.g. favorite flavor and how they use it]</span></p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">C</span><span><cite><span class="ph">[CUSTOMER NAME]</span></cite><small><span class="ph">[CITY]</span> · Customer</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CONTACT & ORDER ===================== -->
+    <section class="section section--cream" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <header class="section-head" style="margin-bottom:2rem">
+            <p class="eyebrow" data-reveal>Order &amp; Inquire</p>
+            <h2 id="contact-title" data-reveal style="--d:1">Let's get you spreading</h2>
+            <p data-reveal style="--d:2">Order for home, become a reseller, or ask about wholesale and rebranding. We reply fastest on Facebook Messenger.</p>
+          </header>
+          <!-- TODO: replace contact placeholders -->
+          <ul class="contact-list" data-reveal style="--d:3">
+            <li><span class="icon"><svg aria-hidden="true"><use href="#i-fb"/></svg></span>
+              <span><b>Facebook</b><a href="https://www.facebook.com/stellasspread" target="_blank" rel="noopener">facebook.com/stellasspread</a></span></li>
+            <li><span class="icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span><b>Phone / Viber</b><a href="tel:[PHONE]"><span class="ph">[PHONE NUMBER]</span></a></span></li>
+            <li><span class="icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <span><b>Email</b><a href="mailto:[EMAIL]"><span class="ph">[EMAIL ADDRESS]</span></a></span></li>
+            <li><span class="icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+              <span><b>Location</b><span class="ph">[BUSINESS ADDRESS]</span></span></li>
+          </ul>
+          <a class="btn btn--ghost" href="https://m.me/stellasspread" target="_blank" rel="noopener" data-reveal style="--d:4">
+            <svg aria-hidden="true" style="width:20px;height:20px"><use href="#i-messenger"/></svg> Chat on Messenger
+          </a>
+        </div>
+
+        <!-- Inquiry form: no backend needed. On submit it composes the message, copies it,
+             and opens Messenger so the customer can paste and send. -->
+        <div class="form-card" data-reveal="right">
+          <form id="inquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="f-phone">Mobile number</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09XX XXX XXXX">
+              </div>
+              <div class="field">
+                <label for="f-type">I'm interested in</label>
+                <select id="f-type" name="type">
+                  <option>Retail order</option>
+                  <option>Reseller</option>
+                  <option>Wholesale</option>
+                  <option>Rebranding / custom label</option>
+                  <option>Gift boxes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-flavor">Flavor</label>
+                <select id="f-flavor" name="flavor">
+                  <option>All flavors</option>
+                  <option>Choco Fudge</option>
+                  <option>Dark Sweet Chocolate</option>
+                  <option>Yema Caramel</option>
+                  <option>Ube Pastillas</option>
+                  <option>Cookies &amp; Cream</option>
+                  <option>Five-Flavor Gift Box</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="f-location">City / Province</label>
+                <input id="f-location" name="location" type="text" autocomplete="address-level2">
+              </div>
+              <div class="field field--full">
+                <label for="f-msg">Message</label>
+                <textarea id="f-msg" name="message" placeholder="Sizes, quantities, delivery date…"></textarea>
+              </div>
+            </div>
+            <button class="btn btn--gold btn--block" type="submit" style="margin-top:1.2rem">
+              Send via Messenger <svg aria-hidden="true"><use href="#i-messenger"/></svg>
+            </button>
+            <p class="form-hint">Clicking Send copies your message and opens Messenger. Just paste and send.</p>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 8. FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <picture>
+            <source type="image/webp" srcset="images/logo-white-460.webp">
+            <img src="images/logo-white-460.png" alt="Stella's Spreads" width="460" height="202" loading="lazy">
+          </picture>
+          <p>Homemade-style, proudly Filipino spreads. More than just a spread.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/stellasspread" target="_blank" rel="noopener" aria-label="Stella's Spreads on Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+            <a href="https://m.me/stellasspread" target="_blank" rel="noopener" aria-label="Message Stella's Spreads on Messenger"><svg aria-hidden="true"><use href="#i-messenger"/></svg></a>
+          </div>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#products">Flavors</a></li>
+            <li><a href="#packages">Reseller &amp; Wholesale</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Flavors</h2>
+          <ul>
+            <li>Choco Fudge</li><li>Dark Sweet Chocolate</li><li>Yema Caramel</li><li>Ube Pastillas</li><li>Cookies &amp; Cream</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Stella's Spreads Food Products Manufacturing. All rights reserved.</p>
+        <p>Made with love in the Philippines 🇵🇭</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="fab" href="https://m.me/stellasspread" target="_blank" rel="noopener" aria-label="Chat with Stella's Spreads on Messenger">
+    <svg aria-hidden="true"><use href="#i-messenger"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
